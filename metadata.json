@@ -1,0 +1,6 @@
+{
+  "name": "소록",
+  "description": "온디바이스 암호화 저장과 하이브리드 무료 AI 요약을 지원하는 스마트 회의록 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

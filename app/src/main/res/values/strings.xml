@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">소록</string>
+    <string name="app_tagline">조용하고 안전한 온디바이스 회의록</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">회의록</string>
+    <string name="nav_search">검색</string>
+    <string name="nav_knowledge">학습·사전</string>
+    <string name="nav_settings">자동화·보안</string>
+
+    <!-- Actions & Common -->
+    <string name="action_start_recording">회의 녹음 시작</string>
+    <string name="action_stop_recording">녹음 종료 및 요약</string>
+    <string name="action_pause">일시정지</string>
+    <string name="action_resume">재개</string>
+    <string name="action_bookmark">북마크</string>
+    <string name="action_highlight">중요 발언</string>
+    <string name="action_save">저장</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_add">추가</string>
+    <string name="action_back">뒤로 가기</string>
+    <string name="action_enhance_ai">무료 Gemini AI로 정교화</string>
+    <string name="action_regenerate_local">오프라인 로컬 요약 실행</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_emblem">소록 브랜드 엠블럼</string>
+    <string name="cd_empty_notes">빈 회의록 일러스트레이션</string>
+    <string name="cd_editorial_header">에디토리얼 웨이브 헤더 배경</string>
+    <string name="cd_encryption_shield">AES-256-GCM 로컬 암호화 활성</string>
+    <string name="cd_calendar_auto">캘린더 자동 시작 루틴</string>
+    <string name="cd_start_recording">새 회의 녹음 시작</string>
+    <string name="cd_bookmark_segment">타임스탬프 북마크 추가</string>
+    <string name="cd_highlight_segment">중요 발언 하이라이트 전환</string>
+    <string name="cd_speaker_avatar">화자 프로필 배지</string>
+    <string name="cd_clear_search">검색어 지우기</string>
+
+    <!-- Recording Service Notification -->
+    <string name="recording_channel_name">회의 녹음 진행</string>
+    <string name="recording_channel_desc">실시간 회의 녹음 및 음성 인식 상태를 표시합니다.</string>
+    <string name="recording_notification_title">소록 회의 녹음 중</string>
+    <string name="recording_notification_body">음성이 기기 내부에 암호화되어 안전하게 기록되고 있습니다.</string>
+</resources>
